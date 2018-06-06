@@ -1,0 +1,7 @@
+# Bienvenue sur le site wiki de Job+!
+Job+ est une application mobile permettant de faire du maillage entre les entreprises qui offrent des emplois et les utilisateurs chercheurs d'emploi.
+
+[Guide du développeur](https://github.com/Steve28/Jobplus/wiki/guide-du-developpeur)
+
+[Architecture et conception](https://github.com/Steve28/Jobplus/wiki/architecture-et-conception)
+
