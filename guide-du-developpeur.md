@@ -1,16 +1,14 @@
-
-        ---------------> guide du développeur <----------------
- ----------------------> Bienvenue sur le wiki du projet <-----------------------------   
-JobPlus est une application mobile qui permet de chercher un emploi sur un téléphone Android. Ce projet est réalisé en mode agile, qui débute de Février 2018 et termine juin 2018.
+# INTRODUCTION
+JobPlus est une application mobile qui permet a un chercheur d'emploi d'etre notifier lorsqu'une entrepise utilisant l'application a un poste vacant. sur un téléphone Android. Ce projet est réalisé en mode agile, qui débute de Février 2018 et termine juin 2018.
 
 
-           ==============> Définition de termine <=============
-Pour chacune des fonctionnalités (ou élément du carnet de produit)
-.la normalisation du programme se fait respecter à travers les codes.
-.la documentation a été faite par les fonctions et les classes qui font partir du programme.
-.les développeurs ont pris le temps de tester les fonctionnalités
-.deux développeurs est charge pour la révision du code et tests fonctionnels
-.un serveur se charge pour le déploiement de l'application.
+Environnement de developpement et Pre-requis
+Pour developper l'application Job+, une equipe aura besoin :
+1-access a l'internet
+2-un Ordinateur operationnel 
+3-d'installer java, json,android studion, sdk android, mysql, wamp.
+4-un compte actif sur Github et l'administrateur du projet doit ajouter l'equipe comme l'un des collaborateur. ca va donner a l'equipe le droit de lecture et d'ecriture au depot du projet
+5- 
      
 Pour les livrables de types "document"
 .pour chaque document envoyé, le groupe se charge de réviser le texte au total (revue par les pairs).
@@ -24,18 +22,14 @@ Tous les utilisateurs qui possèderont un téléphone Android  peuvent   téléc
 
 1.	Avoir accès à internet et être connecté au réseau mobile ou à un réseau wifi
 
-•	Environnements de déploiement
+# Pour Compiler et interpreter l'application
 Vous devez tout d'abord télécharger le projet sur github dans le dépôt du projet pour compiler et interpréter l'application.
 
-==========================================================
-------------------------------------->la partie graphique<-----------------------------------
-========================================================
- L’application  peut être interprétée en utilisant n’importe quel téléphone Android  pour voir l'interface pour la partie graphique de l'application.
+**la partie graphique**
+L’application  peut être interprétée en utilisant n’importe quel téléphone Android  pour voir l'interface pour la partie graphique de l'application.
 
-==========================================================
------------------------------------>la partie API<----------------------------------------------
-========================================================
-Quand vous aurez terminé d'installer Android studio, vous devez suivre les étapes pour faire le Hello Word qui va  permettre d'aller dans  le répertoire.
+**la partie API**
+Quand vous aurez terminé d'installer Android studio, vous devez suivre les étapes pour faire le Hello Word qui va vous permettre d'aller dans  le répertoire.
 Copier le SDK qui est dans Android studio dans ce répertoire qui se trouve sur la machine de développement .Il contient d'un ensemble de packages tels que  
 
 
