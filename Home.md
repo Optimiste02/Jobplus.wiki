@@ -6,3 +6,6 @@ Job+ est une application mobile permettant de faire du maillage entre les entrep
 [Architecture et conception](https://github.com/Steve28/Jobplus/wiki/architecture-et-conception)
 
 ## Définition de "Terminé"
+* Le revue par les pairs ont été effectués.
+* Les nomres de programmation ont été respectés par le code.
+* Chaque fontionnalité est testé par les developpeurs.
