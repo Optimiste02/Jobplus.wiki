@@ -1,5 +1,7 @@
 ## Introduction
-JOB+ est une application mobile concu l'aide 
+JOB+ est une application mobile concu par une equipe appelé "OPTIMISTE" dans le but de creer une interaction directe entre les entreprises et les chercheur d'emlpoi. L'application permet a:
+1- Une entreprise de publier un avis de recrutement pour un poste vacant 
+2- Un chercheur d'emploi d'etre notifier lorsqu'une entrepise publie un avis de recrutement pour un poste vacant. le chercheur d'emploi poura aussi postuler et partager l'avis de recrutement.
 
 ## Environnement de developpement et Pré-requis
 Pour le dveloppement de l'application mobile JOB+ les developpeurs devrait se munir des elements qui suit:
