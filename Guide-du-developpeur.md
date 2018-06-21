@@ -6,3 +6,11 @@ Pour le dveloppement de l'application mobile JOB+ les developpeurs devrait se mu
 
 1.  Telecharger et installer un environnement de développement nommé Android Studio (3.0.1) fournis par Google depuis 2004, basé sur l’EDI de IntelliJ IDEA. Cet environnement a pour but de remplacer l’ancienne solution qui était basée sur Eclipse et d’un plugin dédié, plus supporté aujourd’hui. Ce nouvel outil a principalement pour but de simplifier le développement et de disposer d’une interface de programmation plus intuitive qu’Eclipse.
 Elle permet principalement de développer des applications natives en langages Java mais, vous pourrez également écrire du code C++ même si cette solution est moins courante.
+
+* Les developpeurs devrez disposer au minimum :
+
+    D’un ordinateur tournant soit sous Mac OS, LINUX ou Windows (version 64 ou 32 bits)
+    D’un minimum de 8 Go (pour travailler dans de bonnes conditions)
+    8 Go de disque dur de libre.
+    D’un JDK en version 7 ou supérieur
+    
