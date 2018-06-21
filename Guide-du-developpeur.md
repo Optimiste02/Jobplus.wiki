@@ -1,7 +1,7 @@
 ## Introduction
 JOB+ est une application mobile concu l'aide 
 
-## Environnement de developpement 
+## Environnement de developpement et Pré-requis
 Pour le dveloppement de l'application mobile JOB+ les developpeurs devrait se munir des elements qui suit:
 
 1.  Telecharger et installer un environnement de développement nommé Android Studio (3.0.1) fournis par Google depuis 2004, basé sur l’EDI de IntelliJ IDEA. Cet environnement a pour but de remplacer l’ancienne solution qui était basée sur Eclipse et d’un plugin dédié, plus supporté aujourd’hui. Ce nouvel outil a principalement pour but de simplifier le développement et de disposer d’une interface de programmation plus intuitive qu’Eclipse.
@@ -21,15 +21,20 @@ Vous trouverez [ici](https://openclassrooms.com/courses/creez-des-applications-p
 
 2. Accedez a [Github](www.github.com) pour l'ouverture d'un compte si vous en avez, et demander aux administrateurs du projet de vous ajouter comme collaborateur afin d'avoir un access total au depot du projet.
 
-3. Telecharger et installer [Wampserver](http://www.wampserver.com/). 
+3. Telecharger et installer [Wampserver](http://www.wampserver.com/). C'est une plateforme de développement Web de type WAMP, permettant de faire fonctionner localement (sans avoir à se connecter à un serveur externe) des scripts PHP. WampServer n'est pas en soi un logiciel, mais un environnement comprenant trois serveurs (Apache, MySQL et MariaDB), un interpréteur de script (PHP), ainsi que phpMyAdmin pour l'administration Web des bases MySQL.
 
 4. Un smartphone equipé du systeme d'exploitation android version 4.1 minimale
 
    
-# Pour compiler/interpreter l'application 
+##  Pour compiler/interpreter l'application 
 Pour la compilation et l'interpretation de l'application veuillez à bien suivre les étapes enumerer ci-dessous.
 
 ## La partie graphique
 1. Pour acceder au design de l'application JOB+ il vous faut un smartphone ayant comme systeme d'exploitation ANDROID version 4.1 minimale
 
-1. Lancer le Wampserver
+## La base de données
+Vous trouverez la structure de la base de données dans le repertoire BD du projet. 
+
+
+
+
