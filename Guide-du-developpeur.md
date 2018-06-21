@@ -16,4 +16,6 @@ Elle permet principalement de développer des applications natives en langages J
     8 Go de disque dur de libre.
 
     D’un JDK en version 7 ou supérieur
+
+Vous trouverez [ici](https://openclassrooms.com/courses/creez-des-applications-pour-android/installation-et-configuration-des-outils) un guide d'instalation et de configuration
     
