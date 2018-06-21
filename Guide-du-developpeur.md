@@ -10,7 +10,10 @@ Elle permet principalement de développer des applications natives en langages J
 * Les developpeurs devrez disposer au minimum :
 
     D’un ordinateur tournant soit sous Mac OS, LINUX ou Windows (version 64 ou 32 bits)
+
     D’un minimum de 8 Go (pour travailler dans de bonnes conditions)
+
     8 Go de disque dur de libre.
+
     D’un JDK en version 7 ou supérieur
     
