@@ -17,5 +17,8 @@ Elle permet principalement de développer des applications natives en langages J
 
     D’un JDK en version 7 ou supérieur
 
-Vous trouverez [ici](https://openclassrooms.com/courses/creez-des-applications-pour-android/installation-et-configuration-des-outils) un guide d'instalation et de configuration
+Vous trouverez [ici](https://openclassrooms.com/courses/creez-des-applications-pour-android/installation-et-configuration-des-outils) un guide d'instalation et de configuration.
+
+1. Accedez a [Github](www.github.com) pour l'ouverture d'un compte si vous en avez, et demander aux administrateurs du projet de vous ajouter comme collaborateur afin d'avoir un access total au depot du projet
+
     
