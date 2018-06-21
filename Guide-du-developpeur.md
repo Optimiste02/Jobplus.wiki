@@ -25,4 +25,11 @@ Vous trouverez [ici](https://openclassrooms.com/courses/creez-des-applications-p
 
 4. Un smartphone equipé du systeme d'exploitation android version 4.1 minimale
 
-    
+   
+# Pour compiler/interpreter l'application 
+Pour la compilation et l'interpretation de l'application veuillez à bien suivre les étapes enumerer ci-dessous.
+
+## La partie graphique
+1. Pour acceder au design de l'application JOB+ il vous faut un smartphone ayant comme systeme d'exploitation ANDROID version 4.1 minimale
+
+1. Lancer le Wampserver
