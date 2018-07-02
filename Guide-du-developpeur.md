@@ -35,7 +35,7 @@ Pour la compilation et l'interpretation de l'application veuillez à bien suivre
 1. Pour acceder au design de l'application JOB+ il vous faut un smartphone ayant comme systeme d'exploitation ANDROID version 4.1 minimale
 
 ## La base de données
-Vous trouverez la structure de la base de données dans le repertoire BD du projet. 
+Ici vous trouverez la structure de la base de données sur Google Drive. [BD](https://drive.google.com/drive/folders/12i0IsS6jQV97RMYzpCyatD5joD_smKO0?usp=sharing)
 
 
 
